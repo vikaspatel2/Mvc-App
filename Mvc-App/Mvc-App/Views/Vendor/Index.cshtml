@@ -1,0 +1,172 @@
+﻿@* @model Mvc_App.Models.VendorMast *@
+@model Mvc_App.Models.VendorIndexVM
+
+@{
+    ViewData["Title"] = "Company Details";
+}
+
+<link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+
+<h2 class="mb-4">Vendor Details</h2>
+
+<ul class="nav nav-tabs" id="vendorTab" role="tablist">
+    <li class="nav-item" role="presentation">
+        <button class="nav-link active"
+                id="add-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#add"
+                type="button"
+                role="tab">
+            Add
+        </button>
+    </li>
+    <li class="nav-item" role="presentation">
+        <button class="nav-link"
+                id="list-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#list"
+                type="button"
+                role="tab">
+            List
+        </button>
+    </li>
+</ul>
+
+<div class="tab-content pt-4" id="vendorTabContent">
+
+    <div class="tab-pane fade show active" id="add" role="tabpanel">
+
+        @Html.ValidationSummary(true, "", new { @class = "text-danger mb-3" })
+
+        <form asp-action="Index" method="post">
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label">Company Name</label>
+                    <input asp-for="NewVendor.CompanyName" class="form-control" />
+                    <span asp-validation-for="NewVendor.CompanyName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input asp-for="NewVendor.Email" class="form-control" />
+                    <span asp-validation-for="NewVendor.Email" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label">GSTIN</label>
+                    <input asp-for="NewVendor.GSTIN" class="form-control" />
+                    <span asp-validation-for="NewVendor.GSTIN" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Phone</label>
+                    <input asp-for="NewVendor.Phone" class="form-control" maxlength="10"
+                           inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" />
+                    <span asp-validation-for="NewVendor.Phone" class="text-danger"></span>
+                </div>
+            </div>
+
+            <hr />
+
+            <h5 class="mb-3">Address</h5>
+
+            <div class="mb-3">
+                <label class="form-label">Street</label>
+                <input asp-for="NewVendor.Street" class="form-control" />
+                <span asp-validation-for="NewVendor.Street" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Street 2</label>
+                <input asp-for="NewVendor.Street2" class="form-control" />
+                <span asp-validation-for="NewVendor.Street2" class="text-danger"></span>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <label class="form-label">City</label>
+                    <input asp-for="NewVendor.City" class="form-control" />
+                    <span asp-validation-for="NewVendor.City" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">ZIP</label>
+                    <input asp-for="NewVendor.ZIP" class="form-control" maxlength="6" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '')" />
+                    <span asp-validation-for="NewVendor.ZIP" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">State</label>
+                    <input asp-for="NewVendor.State" class="form-control" />
+                    <span asp-validation-for="NewVendor.State" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label">Country</label>
+                <input asp-for="NewVendor.Country" class="form-control" />
+                <span asp-validation-for="NewVendor.Country" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Submit
+            </button>
+
+        </form>
+    </div>
+
+    <!-- LIST TAB -->
+    <div class="tab-pane fade" id="list" role="tabpanel">
+
+        <table class="table table-bordered table-striped">
+            <thead class="table-light">
+                <tr>
+                    <th>Company Name</th>
+                    <th>Email</th>
+                    <th>GSTIN</th>
+                    <th>Phone</th>
+                    <th>Street</th>
+                    <th>Street 2</th>
+                    <th>City</th>
+                    <th>ZIP</th>
+                    <th>State</th>
+                    <th>Country</th>
+                </tr>
+            </thead>
+
+            @* Uncomment when Vendors list is ready *@
+            
+          <tbody>
+                @foreach (var v in Model.VendorList)
+            {
+                <tr>
+                    <td>@v.CompanyName</td>
+                    <td>@v.Email</td>
+                    <td>@v.GSTIN</td>
+                    <td>@v.Phone</td>
+                    <td>@v.Street</td>
+                    <td>@v.Street2</td>
+                    <td>@v.City</td>
+                    <td>@v.ZIP</td>
+                    <td>@v.State</td>
+                    <td>@v.Country</td>
+                </tr>
+            }
+            </tbody> 
+           
+
+        </table>
+    </div>
+</div>
+
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script> @{
+    await Html.RenderPartialAsync("_ValidationScriptsPartial");
+}
+}
+

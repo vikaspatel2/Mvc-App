@@ -1,0 +1,49 @@
+﻿@{
+    Layout = null;
+}
+
+@using (Html.BeginForm("SignInWithModel", "Account", FormMethod.Post))
+{
+    <div class="login-container">
+        <div class="card login-card">
+            <div class="card-header login-header">
+                <h4>Sign In</h4>
+                <p class="text-light small mb-0">Welcome back 👋</p>
+            </div>
+
+            <div class="card-body">
+                <div class="mb-3">
+                    @Html.Label("UserName", "Email Address", new { @class = "form-label" })
+                    @Html.TextBox("UserName", null, new
+                    {
+                        @class = "form-control form-control-lg",
+                                @placeholder = "Enter your email"
+                                })
+            </div>
+
+            <div class="mb-3">
+                @Html.Label("Password", "Password", new { @class = "form-label" })
+                @Html.Password("Password", null, new {@class = "form-control form-control-lg",@placeholder = "Enter your password"})
+            </div>
+
+           @*  @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-danger text-center">@ViewBag.Error</div>
+                } *@
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary btn-lg">
+                        Sign In
+                    </button>
+                </div>
+            </div>
+
+            <div class="card-footer text-center">
+                <small>
+                    Don’t have an account?
+                    <a asp-action="Register" class="fw-bold btn-primary btn-lg">Register</a>
+                </small>
+            </div>
+        </div>
+    </div>
+}

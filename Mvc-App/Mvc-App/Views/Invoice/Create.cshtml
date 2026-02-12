@@ -1,0 +1,326 @@
+﻿@model InvoiceCreateViewModel
+@{
+    ViewBag.Title = "Create Invoice";
+}
+<style>
+    .hidden-div {
+        display: none;
+    }</style>
+
+<ul class="nav nav-tabs">
+    <li class="nav-item">
+        <button class="nav-link active" data-bs-toggle="tab" data-bs-target="#add">
+            Add Invoice
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" data-bs-target="#list">
+            Invoice List
+        </button>
+    </li>
+</ul>
+
+<div class="tab-content mt-4">
+
+    <!-- add tab -->
+    <div class="tab-pane fade show active" id="add">
+
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white">
+                Create Invoice
+            </div>
+
+            <div class="card-body">
+                <form method="post" autocomplete="off">
+
+                    <div class="row mb-3">
+                        <div class="col-md-3">
+                            <label class="form-label">Vendor</label>
+                            <select asp-for="SelectedVendorId" asp-items="Model.Vendors" class="form-select"></select>
+                        </div>
+
+                        <div class="col-md-3">
+                            <label class="form-label">Branch</label>
+                            <select asp-for="SelectedBranchId" asp-items="Model.Branches" class="form-select"></select>
+                        </div>
+
+                        <div class="col-md-3 hidden-div">
+                            <label class="form-label">Invoice No</label>
+                            <input asp-for="InvoiceNo" class="form-control" type="hidden" />
+                        </div>
+
+                        <div class="col-md-3">
+                            <label class="form-label">Invoice Date</label>
+                            <input asp-for="InvoiceDate" type="date" class="form-control" />
+                        </div>
+                    </div>
+
+                    <h5 class="mt-4">Invoice Items</h5>
+
+                    <div class="table-responsive">
+                        <table class="table table-bordered align-middle">
+                            <thead class="table-light">
+                                <tr class="text-center">
+                                    <th>#</th>
+                                    <th>Item</th>
+                                    <th>Description</th>
+                                    <th>HSN</th>
+                                    <th>Qty</th>
+                                    <th>Rate</th>
+                                    <th>TaxType</th>
+                                    <th>TaxPer</th>
+                                    <th>Discount</th>
+                                    <th>Amount</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @for (int i = 0; i < Model.Items.Count; i++)
+                                {
+                                    <tr>
+                                        <td class="text-center">@(@i + 1)</td>
+
+                                        <td>
+                                            @*  <select asp-for="Items[@i].SelectedItemId" *@
+                                            @*   asp-items="Model.AvailableItems" 
+                                                class="form-select"></select> *@
+                                            <input asp-for="Items[@i].Item"
+                                                   class="form-control" />
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].Description"
+                                                   class="form-control" />
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].HSNCode"
+                                                   class="form-control" />
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].Quantity"
+                                                   class="form-control text-end qty" />
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].Rate"
+                                                   class="form-control text-end rate" />
+                                        </td>
+
+                                        <td>
+                                            <select asp-for="Items[@i].TaxType" class="form-control text-center taxtype" style="width: 120px;">
+                                                <option value="">Select Tax</option>
+                                                <option value="1">CGST + SGST</option>
+                                                <option value="2">IGST</option>
+
+                                            </select>
+
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].TaxPer"
+                                                   class="form-control text-end per" min="0" placeholder="%" />
+
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].Discount"
+                                                   class="form-control text-end discount" />
+                                        </td>
+
+                                        <td>
+                                            <input asp-for="Items[@i].Amount"
+                                                   class="form-control text-end amount"
+                                                   readonly />
+                                        </td>
+
+                                        <input type="hidden" asp-for="Items[@i].CGSTPercent" class="cgstPer" />
+                                        <input type="hidden" asp-for="Items[@i].CGSTAmount" class="cgstAmt" />
+
+                                        <input type="hidden" asp-for="Items[@i].SGSTPercent" class="sgstPer" />
+                                        <input type="hidden" asp-for="Items[@i].SGSTAmount" class="sgstAmt" />
+
+                                        <input type="hidden" asp-for="Items[@i].IGSTPercent" class="igstPer" />
+                                        <input type="hidden" asp-for="Items[@i].IGSTAmount" class="igstAmt" />
+
+                                        <input type="hidden" asp-for="Items[@i].TaxAmount" class="taxAmt" />
+
+                                    </tr>
+                                }
+
+                            </tbody>
+                        </table>
+
+
+
+                    </div>
+
+                    <div class="text-end mt-2">
+                        <button type="button" class="btn btn-sm btn-primary" onclick="addRow()">Add Item</button>
+                    </div>
+
+                    <div class="text-end mt-3">
+                        <button type="submit" class="btn btn-success px-4">
+                            Save Invoice
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- list tab -->
+    <div class="tab-pane fade" id="list">
+
+        <div class="card shadow-sm">
+            <div class="card-header bg-dark text-white">
+                Invoice List
+            </div>
+
+            <div class="card-body">
+
+                <div class="table-responsive">
+                    <table class="table table-striped table-bordered align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Invoice No</th>
+                                <th>Vendor</th>
+                                <th>Branch</th>
+                                <th>Date</th>
+                                <th class="text-end">Total</th>
+                                <th class="text-center">Print</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var inv in Model.InvoiceList)
+                            {
+                                <tr>
+                                    <td>@inv.InvoiceNo</td>
+                                    <td>@inv.VendorName</td>
+                                    <td>@inv.BranchName</td>
+                                    <td>@inv.InvoiceDate.ToString("dd-MM-yyyy")</td>
+                                    <td class="text-end">@inv.TotalAmount</td>
+                                    <td class="text-center">
+                                        <a asp-action="Print" asp-controller="Invoice" asp-route-invoiceId="@inv.InvoiceId" target="_blank" class="btn btn-sm btn-outline primary"> Print </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+ 
+    function calculateAmount(row) {
+        const qty = parseFloat(row.querySelector('.qty')?.value) || 0;
+        const rate = parseFloat(row.querySelector('.rate')?.value) || 0;
+        const taxType = row.querySelector('.taxtype')?.value || '';
+        const taxPerInput = parseFloat(row.querySelector('.per')?.value) || 0;
+
+        let amountBeforeDiscount = qty * rate;
+        let taxAmount = 0;
+
+        let cgstPer = 0, sgstPer = 0, igstPer = 0;
+        let cgstAmt = 0, sgstAmt = 0, igstAmt = 0;
+
+        const taxDecimal = taxPerInput / 100;
+
+        if (taxType === '1') {
+            const halfTaxRate = taxDecimal / 2;
+
+            cgstPer = taxPerInput / 2;
+            sgstPer = taxPerInput / 2;
+
+            cgstAmt = amountBeforeDiscount * halfTaxRate;
+            sgstAmt = amountBeforeDiscount * halfTaxRate;
+
+            taxAmount = cgstAmt + sgstAmt;
+        }
+        else if (taxType === '2') {
+            igstPer = taxPerInput;
+            igstAmt = amountBeforeDiscount * taxDecimal;
+
+            taxAmount = igstAmt;
+        }
+        else {
+            taxAmount = 0;
+        }
+
+        const discount = parseFloat(row.querySelector('.discount')?.value) || 0;
+
+        const totalAmount = (amountBeforeDiscount + taxAmount) - discount;
+
+        row.querySelector('.cgstPer').value = cgstPer;
+        row.querySelector('.cgstAmt').value = cgstAmt;
+
+        row.querySelector('.sgstPer').value = sgstPer;
+        row.querySelector('.sgstAmt').value = sgstAmt;
+
+        row.querySelector('.igstPer').value = igstPer;
+        row.querySelector('.igstAmt').value = igstAmt;
+
+        row.querySelector('.taxAmt').value = taxAmount;
+
+        row.querySelector('.amount').value = totalAmount.toFixed(2);
+    }
+
+    function handleCalc(e) {
+        
+        if (e.target.closest('tr') && e.target.matches('.qty,.rate,.taxtype,.per,.discount')) {
+            calculateAmount(e.target.closest('tr'));
+        }
+    }
+
+    document.addEventListener('input', handleCalc);
+    document.addEventListener('change', handleCalc);
+
+
+    </script>
+
+<script>
+     function addRow() {
+
+        const tbody = document.querySelector("tbody");
+        const i = tbody.rows.length;
+
+        tbody.insertAdjacentHTML("beforeend", `
+    <tr>
+    <td>${i + 1}</td>
+    <td><input name="Items[${i}].Item" class="form-control" /></td>
+    <td><input name="Items[${i}].Description" class="form-control" /></td>
+    <td><input name="Items[${i}].HSNCode" class="form-control" /></td>
+    <td><input name="Items[${i}].Quantity" class="form-control qty" /></td>
+    <td><input name="Items[${i}].Rate" class="form-control rate" /></td>
+    <td>
+    <select name="Items[${i}].TaxType" class="form-control taxtype">
+    <option value="">Select</option>
+    <option value="1">CGST + SGST</option>
+    <option value="2">IGST</option>
+    </select>
+    </td>
+    <td><input name="Items[${i}].TaxPer" class="form-control per" /></td>
+    <td><input name="Items[${i}].Discount" class="form-control discount" /></td>
+    <td><input name="Items[${i}].Amount" class="form-control amount" readonly /></td>
+
+    <input type="hidden" name="Items[${i}].CGSTPercent" class="cgstPer" />
+    <input type="hidden" name="Items[${i}].CGSTAmount" class="cgstAmt" />
+    <input type="hidden" name="Items[${i}].SGSTPercent" class="sgstPer" />
+    <input type="hidden" name="Items[${i}].SGSTAmount" class="sgstAmt" />
+    <input type="hidden" name="Items[${i}].IGSTPercent" class="igstPer" />
+    <input type="hidden" name="Items[${i}].IGSTAmount" class="igstAmt" />
+    <input type="hidden" name="Items[${i}].TaxAmount" class="taxAmt" />
+    </tr>`);
+    }
+</script>
+
+
+

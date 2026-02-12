@@ -1,0 +1,75 @@
+﻿@model Mvc_App.Models.ItemMastModel
+@* 
+@{
+    ViewBag.Title = "Item Master";
+    var items = Model.ItemList ?? new List<Mvc_App.Models.ItemMast>();
+} *@
+
+<h2>Add Item</h2>
+
+<ul class="nav nav-tabs" id="itemTab" role="tablist">
+    <li class="nav-item" role="presentation">
+        <button class="nav-link active"
+                id="add-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#add"
+                type="button"
+                role="tab">
+            Add
+        </button>
+    </li>
+    <li class="nav-item" role="presentation">
+        <button class="nav-link"
+                id="list-tab"
+                data-bs-toggle="tab"
+                data-bs-target="#list"
+                type="button"
+                role="tab">
+            List
+        </button>
+    </li>
+</ul>
+
+<div class="tab-content pt-4" id="itemTabContent">
+    <div class="tab-pane fade show active" id="add" role="tabpanel">
+        <form asp-action="Index" method="post" autocomplete="off">
+            <div>
+                <label>Item Name</label>
+                <input asp-for="ItemName" class="form-control" />
+                <span asp-validation-for="ItemName" class="text-danger"></span>
+            </div>
+            <div>
+                <label>HSN Code</label>
+                <input asp-for="HSNCode" class="form-control" />
+                <span asp-validation-for="HSNCode" class="text-danger"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Add Item</button>
+        </form>
+    </div>
+
+    <div class="tab-pane fade" id="list" role="tabpanel">
+
+        <h3>Item List</h3>
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th>Sl No</th>
+                    <th>Item Name</th>
+                    <th>HSN Code</th>
+                </tr>
+            </thead>
+            @* <tbody>
+        @for (int i = 0; i < items.Count; i++)
+        {
+            var item = items[i];
+            <tr>
+                <td>@(i + 1)</td>
+                <td>@item.ItemName</td>
+                <td>@item.HSNCode</td>
+            </tr>
+        }
+    </tbody> *@
+        </table>
+    </div>
+</div>
+

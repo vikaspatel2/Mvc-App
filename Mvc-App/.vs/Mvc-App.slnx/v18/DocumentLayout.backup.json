@@ -1,0 +1,704 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\controllers\\invoicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\models\\invoicecreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\models\\invoicecreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\helper\\generateinvoiceno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\helper\\generateinvoiceno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\invoice\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\invoice\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\vendor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\vendor\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\account\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\invoice\\print.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\invoice\\print.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\models\\vendormast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\models\\vendormast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\controllers\\branchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\controllers\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\controllers\\vendorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\models\\branchmast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\models\\branchmast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\models\\itemmastmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\models\\itemmastmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\controllers\\itemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\controllers\\itemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\item\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\item\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\branch\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\models\\vendorindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\models\\vendorindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\account\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\account\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\account\\signinwithmodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\account\\signinwithmodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|c:\\users\\vikas\\source\\repos\\mvc-app\\mvc-app\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D6711260-D1F8-4B58-B572-C1C328199984}|Mvc-App\\Mvc-App.csproj|solutionrelative:mvc-app\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1192,
+          "SelectedChildIndex": 45,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Mvc-App\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:31:50.237Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:140:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:144:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1961808783:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:145:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:141:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:149:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:150:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:151:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:152:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:153:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:154:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:148:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:147:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:146:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2034310101:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:30909877:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1816525380:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2041195094:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1068117175:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvoiceCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\InvoiceCreateViewModel.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Models\\InvoiceCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\InvoiceCreateViewModel.cs",
+              "RelativeToolTip": "Mvc-App\\Models\\InvoiceCreateViewModel.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAA9wI0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T11:32:38.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InvoiceController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\InvoiceController.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Controllers\\InvoiceController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\InvoiceController.cs",
+              "RelativeToolTip": "Mvc-App\\Controllers\\InvoiceController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T09:18:39.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Invoice\\Create.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Invoice\\Create.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Invoice\\Create.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Invoice\\Create.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAIwIIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T09:19:57.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Vendor\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Vendor\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Vendor\\Index.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Vendor\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T13:16:08.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Program.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Program.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Program.cs",
+              "RelativeToolTip": "Mvc-App\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAABkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T12:34:36.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenerateInvoiceNo.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Helper\\GenerateInvoiceNo.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Helper\\GenerateInvoiceNo.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Helper\\GenerateInvoiceNo.cs",
+              "RelativeToolTip": "Mvc-App\\Helper\\GenerateInvoiceNo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-23T10:21:42.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Print.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Invoice\\Print.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Invoice\\Print.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Invoice\\Print.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Invoice\\Print.cshtml",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAUwJoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T11:33:03.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Mvc-App\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:45:18.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VendorMast.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\VendorMast.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Models\\VendorMast.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\VendorMast.cs",
+              "RelativeToolTip": "Mvc-App\\Models\\VendorMast.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:20:28.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Account\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\Index.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Account\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T12:33:08.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "VendorController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\VendorController.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Controllers\\VendorController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\VendorController.cs",
+              "RelativeToolTip": "Mvc-App\\Controllers\\VendorController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:55:57.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BranchController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\BranchController.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Controllers\\BranchController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\BranchController.cs",
+              "RelativeToolTip": "Mvc-App\\Controllers\\BranchController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:25:12.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BranchMast.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\BranchMast.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Models\\BranchMast.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\BranchMast.cs",
+              "RelativeToolTip": "Mvc-App\\Models\\BranchMast.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:22:58.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ItemMastModel.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\ItemMastModel.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Models\\ItemMastModel.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\ItemMastModel.cs",
+              "RelativeToolTip": "Mvc-App\\Models\\ItemMastModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:46:04.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAmwDQAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T06:30:44.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\appsettings.json",
+              "RelativeDocumentMoniker": "Mvc-App\\appsettings.json",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\appsettings.json",
+              "RelativeToolTip": "Mvc-App\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T13:32:46.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ItemController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\ItemController.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Controllers\\ItemController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\ItemController.cs",
+              "RelativeToolTip": "Mvc-App\\Controllers\\ItemController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T07:49:40.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Branch\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Branch\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Branch\\Index.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Branch\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T07:28:04.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Item\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Item\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Item\\Index.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Item\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T07:57:50.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T06:33:02.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "VendorIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\VendorIndexViewModel.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Models\\VendorIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\VendorIndexViewModel.cs",
+              "RelativeToolTip": "Mvc-App\\Models\\VendorIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T14:06:46.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SignInWithModel.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\SignInWithModel.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Account\\SignInWithModel.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\SignInWithModel.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Account\\SignInWithModel.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T13:00:30.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SignIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\SignIn.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Account\\SignIn.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Account\\SignIn.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Account\\SignIn.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-19T12:33:23.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Models\\Register.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Models\\Register.cs",
+              "RelativeToolTip": "Mvc-App\\Models\\Register.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wB0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:24:00.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T09:24:48.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Mvc-App\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Mvc-App\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T06:30:42.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Mvc-App\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Mvc-App\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:15:05.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "Mvc-App\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\vikas\\source\\repos\\Mvc-App\\Mvc-App\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "Mvc-App\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-19T13:22:34.343Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 326,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

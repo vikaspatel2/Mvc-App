@@ -1,0 +1,199 @@
+﻿@model InvoicePrintViewModel
+@{
+    Layout = null;
+}
+
+<html>
+<head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #888;
+            padding: 3px;
+            text-align: left;
+        }
+
+        th {
+            background: #f0f0f0;
+        }
+
+        .right {
+            text-align: right;
+        }
+
+        .bold {
+            font-weight: bold;
+        }
+
+        .no-border {
+            border: none !important;
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print" id="printBtn" onclick="window.print()">Print</button>
+    <br />
+
+    <!-- Header Table -->
+    <table>
+        <tr>
+            <td colspan="2">
+                <b>@Model.SellerName</b><br />@Html.Raw(Model.SellerAddress)<br />
+                GSTIN/UIN: @Model.SellerGSTIN<br />
+                State Name: @Model.SellerStateName, Code : @Model.SellerStateCode
+            </td>
+            <td>Invoice No.<br /><b>@Model.InvoiceNo</b></td>
+            <td>Dated<br /><b>@Model.InvoiceDate.ToString("dd-MMM-yyyy")</b></td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                Consignee (Ship to):<br />
+                @Model.BuyerName<br />
+                @Model.BuyerAddress<br />
+                GSTIN/UIN: @Model.BuyerGSTIN<br />
+                State Name: @Model.BuyerStateName, Code: @Model.BuyerStateCode
+            </td>
+            <td colspan="2"></td>
+        </tr>
+    </table>
+    <br />
+
+    <!-- Items Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Sl No</th>
+                <th>Description of Goods</th>
+                <th>HSN/SAC</th>
+                <th>Quantity</th>
+                <th>Rate</th>
+                <th>Taxper</th>
+                <th>Disc</th>
+                <th>Amount</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (int i = 0; i < Model.Items.Count; i++)
+            {
+                var item = Model.Items[i];
+                <tr>
+                    <td class="right">@(@i + 1)</td>
+                    <td>@item.Description</td>
+                    <td>@item.HSNCode</td>
+                    <td class="right">@item.Quantity</td>
+                    <td class="right">@item.Rate</td>
+                    <td class="right">@item.Taxper</td>
+                    <td class="right">@item.Discount</td>
+                    <td class="right">@item.Amount.ToString("N2")</td>
+                </tr>
+            }
+            <tr>
+                <td colspan="3" class="bold right">Total</td>
+               @*  <td class="right bold">@Model.Items.Sum(x => x.Quantity)</td> *@
+                <td colspan="4"></td>
+                <td class="right bold">@Model.TotalAmount.ToString("N2")</td>
+            </tr>
+        </tbody>
+    </table>
+    <br />
+
+    <!-- Amount in Words -->
+    <table>
+        <tr>
+            <td class="no-border">
+                Amount chargeable (in words):<br />
+                <b>@Model.AmountInWords</b><br />E.&amp;O.E.
+            </td>
+        </tr>
+    </table>
+    <br />
+
+    <!-- Tax Summary Table -->
+    <table>
+        <tr>
+            <th>HSN/SAC</th>
+            <th>Taxable Value</th>
+            <th>Central Tax Rate</th>
+            <th>Central Tax Amount</th>
+            <th>State Tax Rate</th>
+            <th>State Tax Amount</th>
+            <th>Total Tax Amount</th>
+        </tr>
+
+        @foreach (var g in Model.Items.GroupBy(x => x.HSNCode))
+        {
+            var first = g.First();
+            <tr>
+                <td>@g.Key</td>
+                <td class="right">@g.Sum(x => x.Amount).ToString("N2")</td>
+
+                @if (first.TaxType == "1")
+                {
+                    <td class="right">@first.CGSTPercent.ToString("N2")</td>
+                    <td class="right">@g.Sum(x => x.CGSTAmount).ToString("N2")</td>
+                    <td class="right">@first.SGSTPercent.ToString("N2")</td>
+                    <td class="right">@g.Sum(x => x.SGSTAmount).ToString("N2")</td>
+                    <td class="right">@g.Sum(x => x.CGSTAmount + x.SGSTAmount).ToString("N2")</td>
+                }
+                else if (first.TaxType == "2")
+                {
+                    <td class="right">@first.IGSTPercent.ToString("N2")</td>
+                    <td class="right">@g.Sum(x => x.IGSTAmount).ToString("N2")</td>
+                    <td class="right">0.00</td>
+                    <td class="right">0.00</td>
+                    <td class="right">@g.Sum(x => x.IGSTAmount).ToString("N2")</td>
+                    
+                }
+                else
+                {
+                    <td class="right">0.00</td>
+                    <td class="right">0.00</td>
+                    <td class="right">0.00</td>
+                    <td class="right">0.00</td>
+                    <td class="right">0.00</td>
+                }
+            </tr>
+        }
+
+        <tr>
+            <th colspan="6" class="right">Total</th>
+            <th class="right">@Model.TotalTax.ToString("N2")</th>
+        </tr>
+    </table>
+    <br />
+
+    Tax Amount (in words):
+    <b>@Model.TaxAmountInWords</b>
+    <br />
+    <br />
+
+    <div style="float:right; text-align:right;">
+        for @Model.SellerName<br /><br /><br />
+        Authorised Signatory
+    </div>
+    <br style="clear:both" />
+    <br />
+
+    <b>Declaration</b>:
+    <br />
+    @Model.Declaration
+
+    <script>
+        window.onbeforeprint = function () {
+            document.getElementById("printBtn").style.display = "none";
+        };
+        window.onafterprint = function () {
+            document.getElementById("printBtn").style.display = "inline-block";
+        };
+    </script>
+</body>
+</html>

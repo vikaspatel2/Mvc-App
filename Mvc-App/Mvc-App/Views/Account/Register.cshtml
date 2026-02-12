@@ -1,0 +1,85 @@
+﻿@model Mvc_App.Models.Register
+
+@{
+    ViewBag.Title = "Register";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <div class="card shadow-sm">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4 class="mb-0">Register</h4>
+                </div>
+
+                <div class="card-body">
+
+                    @using (Html.BeginForm("Register", "Account", FormMethod.Post))
+                    {
+                        @Html.AntiForgeryToken()
+
+                        <div class="mb-3">
+                            @Html.LabelFor(m => m.Username, new { @class = "form-label" })
+                            @Html.TextBoxFor(m => m.Username,new { @class = "form-control", placeholder = "Enter your username" })
+                        @Html.ValidationMessageFor(m => m.Username, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        @Html.LabelFor(m => m.EmailAddress, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.EmailAddress,new { @class = "form-control", placeholder = "Enter your email" })
+                        @Html.ValidationMessageFor(m => m.EmailAddress, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        @Html.LabelFor(m => m.PasswordHash, new { @class = "form-label" })
+                        @Html.PasswordFor(m => m.PasswordHash,new { @class = "form-control", placeholder = "Enter password" })
+                        @Html.ValidationMessageFor(m => m.PasswordHash, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        @Html.LabelFor(m => m.PasswordConfirmed, new { @class = "form-label" })
+                        @Html.PasswordFor(m => m.PasswordConfirmed,new { @class = "form-control", placeholder = "Confirm password" })
+                        @Html.ValidationMessageFor(m => m.PasswordConfirmed, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="mb-3">
+                        @Html.LabelFor(m => m.Address, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.Address,new { @class = "form-control", placeholder = "Enter address" })
+                        @Html.ValidationMessageFor(m => m.Address, "", new { @class = "text-danger" })
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            @Html.LabelFor(m => m.City, new { @class = "form-label" })
+                            @Html.TextBoxFor(m => m.City,new { @class = "form-control", placeholder = "City" })
+                            @Html.ValidationMessageFor(m => m.City, "", new { @class = "text-danger" })
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            @Html.LabelFor(m => m.State, new { @class = "form-label" })
+                            @Html.TextBoxFor(m => m.State,
+                                                        new { @class = "form-control", placeholder = "State" })
+                            @Html.ValidationMessageFor(m => m.State, "", new { @class = "text-danger" })
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        @Html.LabelFor(m => m.ZipCode, new { @class = "form-label" })
+                        @Html.TextBoxFor(m => m.ZipCode,new{@class = "form-control",maxlength = "6",placeholder = "Zip Code",oninput = "this.value = this.value.replace(/[^0-9]/g, '')"})
+                        @Html.ValidationMessageFor(m => m.ZipCode, "", new { @class = "text-danger" })
+                    </div>
+
+                    @Html.ValidationSummary(true, "", new { @class = "text-danger mb-3" })
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">Register</button>
+                    </div>
+                                        }
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
